@@ -1,1 +1,2 @@
 # CursoEthereum
+Soy Lucas Ontiveros, tengo 25 años, soy estudiante de 4to año de Ingeniería en Informática. Me gustaría entender como funciona la blockchain a nivel de código ya que hace algunos años estoy metido en el tema pero siempre como usuario y no como desarrollador. Tengo como objetivo aprender a desarrollar aplicaciones para la Web3 y que en un futuro me sirva para poder trabajar de esto.
